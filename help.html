@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Help</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .section {
+            max-width: 800px;
+            margin: auto;
+            margin-top: 30px;
+        }
+
+        .faq {
+            background: #222;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+
+        .faq h4 {
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="nav-left">
+        <a href="home.html">Home</a>
+        <a href="symptoms.html">Symptoms</a>
+        <a href="help.html" class="active">Help</a>
+        <a href="about.html">About</a>
+    </div>
+    <div id="navRight"></div>
+</div>
+
+<div class="container section">
+
+<h2>Help & Support</h2>
+
+<div class="faq">
+<h4>How to buy medicine?</h4>
+<p>Click on any medicine → click BUY → enter details → order placed.</p>
+</div>
+
+<div class="faq">
+<h4>How to find medicine?</h4>
+<p>Use Symptoms page to find medicines based on your problem.</p>
+</div>
+
+<div class="faq">
+<h4>Payment options?</h4>
+<p>UPI, Card, or Cash on Delivery available.</p>
+</div>
+
+<div class="faq">
+<h4>Delivery time?</h4>
+<p>Usually within 1–3 days depending on location.</p>
+</div>
+
+<div class="faq">
+<h4>Is login required?</h4>
+<p>Optional, but recommended for better experience.</p>
+</div>
+
+</div>
+
+<script>
+window.onload = function () {
+    const username = localStorage.getItem("username");
+    const nav = document.getElementById("navRight");
+
+    if (username) {
+        nav.innerHTML = `
+            <span>👤 ${username}</span>
+            <a href="#" onclick="logout()">Logout</a>
+        `;
+    } else {
+        nav.innerHTML = `<a href="login.html">Login</a>`;
+    }
+};
+
+function logout() {
+    localStorage.removeItem("username");
+    location.reload();
+}
+</script>
+
+</body>
+</html>

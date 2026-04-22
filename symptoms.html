@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Symptoms</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        h2 {
+            text-align: center;
+        }
+
+        .symptoms {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .symptom {
+            background: #222;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .symptom:hover {
+            background: red;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ✅ SAME NAVBAR -->
+<div class="navbar">
+    <div class="nav-left">
+        <a href="home.html">Home</a>
+        <a href="symptoms.html" class="active">Symptoms</a>
+        <a href="help.html">Help</a>
+        <a href="about.html">About</a>
+    </div>
+    <div id="navRight"></div>
+</div>
+
+<div class="container">
+
+<h2>Select Your Symptom</h2>
+
+<div class="symptoms">
+
+<div class="symptom" onclick="goMed(0)">Fever</div>
+<div class="symptom" onclick="goMed(1)">Headache</div>
+<div class="symptom" onclick="goMed(2)">Cold</div>
+<div class="symptom" onclick="goMed(3)">Cough</div>
+<div class="symptom" onclick="goMed(4)">Allergy</div>
+
+<div class="symptom" onclick="goMed(5)">Body Pain</div>
+<div class="symptom" onclick="goMed(6)">Diabetes</div>
+<div class="symptom" onclick="goMed(7)">BP</div>
+<div class="symptom" onclick="goMed(8)">Cholesterol</div>
+<div class="symptom" onclick="goMed(9)">Acidity</div>
+
+<div class="symptom" onclick="goMed(10)">Ulcer</div>
+<div class="symptom" onclick="goMed(11)">Asthma</div>
+<div class="symptom" onclick="goMed(12)">Infection</div>
+<div class="symptom" onclick="goMed(13)">Vitamin Deficiency</div>
+<div class="symptom" onclick="goMed(14)">Dehydration</div>
+
+<div class="symptom" onclick="goMed(15)">Gas</div>
+<div class="symptom" onclick="goMed(16)">Throat Pain</div>
+<div class="symptom" onclick="goMed(17)">Heart Problem</div>
+<div class="symptom" onclick="goMed(18)">Liver Issue</div>
+<div class="symptom" onclick="goMed(19)">Calcium Deficiency</div>
+
+</div>
+
+</div>
+
+<script>
+
+/* LOGIN SAME AS HOME */
+window.onload = function () {
+    const username = localStorage.getItem("username");
+    const nav = document.getElementById("navRight");
+
+    if (username) {
+        nav.innerHTML = `
+            <span>👤 ${username}</span>
+            <a href="#" onclick="logout()">Logout</a>
+        `;
+    } else {
+        nav.innerHTML = `<a href="login.html">Login</a>`;
+    }
+};
+
+function logout() {
+    localStorage.removeItem("username");
+    location.reload();
+}
+
+/* MEDICINE LINKING */
+const medicines = [
+['Paracetamol','image1.avif',50,'Fever & pain relief'],
+['Aspirin','image2.avif',60,'Pain relief'],
+['Ibuprofen','image3.avif',80,'Anti-inflammatory'],
+['Amoxicillin','image4.avif',120,'Antibiotic'],
+['Cetirizine','image5.avif',40,'Allergy'],
+['Azithromycin','image6.avif',150,'Infection'],
+['Dolo 650','image7.avif',35,'Fever'],
+['Metformin','image8.avif',90,'Diabetes'],
+['Atorvastatin','image9.avif',110,'Cholesterol'],
+['Omeprazole','image10.avif',70,'Acidity'],
+['Pantoprazole','image11.avif',75,'Ulcer'],
+['Salbutamol','image3.avif',90,'Asthma'],
+['Augmentin','image4.avif',180,'Infection'],
+['Zincovit','image10.avif',100,'Vitamins'],
+['ORS','image11.avif',25,'Hydration'],
+['Gelusil','image13.avif',50,'Gas'],
+['Strepsils','image2.avif',60,'Throat'],
+['Ecosprin','image3.avif',55,'Heart'],
+['Liv52','image14.avif',90,'Liver'],
+['Shelcal','image15.avif',120,'Calcium']
+];
+
+function goMed(index) {
+    const m = medicines[index];
+
+    localStorage.setItem("med_name", m[0]);
+    localStorage.setItem("med_image", m[1]);
+    localStorage.setItem("med_price", m[2]);
+    localStorage.setItem("med_details", m[3]);
+
+    window.location.href = "medicine.html";
+}
+
+</script>
+
+</body>
+</html>

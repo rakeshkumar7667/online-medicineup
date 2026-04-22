@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .section {
+            max-width: 900px;
+            margin: auto;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.6);
+            line-height: 1.8;
+        }
+
+        h2 {
+            color: #00bfff;
+            text-align: center;
+        }
+
+        p {
+            color: #ddd;
+        }
+
+        ul {
+            color: #ccc;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR (UNCHANGED) -->
+<div class="navbar">
+    <div class="nav-left">
+        <a href="home.html">Home</a>
+        <a href="symptoms.html">Symptoms</a>
+        <a href="help.html">Help</a>
+        <a href="about.html" class="active">About</a>
+    </div>
+    <div id="navRight"></div>
+</div>
+
+<div class="container section">
+
+<div class="card">
+
+<h2>About Our Medicine Platform</h2>
+
+<p>
+Welcome to our online medicine platform.  
+This website is created to make healthcare simple and easy for everyone.
+</p>
+
+<p>
+Users can browse different medicines and view their details before purchasing.  
+The platform also allows users to find medicines based on symptoms.
+</p>
+
+<p>
+The buying process is simple.  
+Just select a medicine, click buy, enter your details, and place the order.
+</p>
+
+<p>
+Our goal is to provide a smooth and user-friendly experience so that anyone can quickly find the right medicine.
+</p>
+
+<p>
+We focus on creating a safe and reliable platform for users.
+</p>
+
+<p>
+Version 1.0 — Developed as a learning project.
+</p>
+
+</div>
+
+</div>
+
+<script>
+window.onload = function () {
+    const username = localStorage.getItem("username");
+    const nav = document.getElementById("navRight");
+
+    if (username) {
+        nav.innerHTML = `
+            <span>👤 ${username}</span>
+            <a href="#" onclick="logout()">Logout</a>
+        `;
+    } else {
+        nav.innerHTML = `<a href="login.html">Login</a>`;
+    }
+};
+
+function logout() {
+    localStorage.removeItem("username");
+    location.reload();
+}
+</script>
+
+</body>
+</html>

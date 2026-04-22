@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medicine Details</title>
+
+    <style>
+        body {
+            background-color: #141414;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: #1f1f1f;
+            padding: 30px;
+            border-radius: 10px;
+            display: inline-block;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        img {
+            border-radius: 10px;
+        }
+
+        button {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            margin: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: darkred;
+        }
+
+        .back {
+            background-color: gray;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <img id="medImg" width="200"><br><br>
+
+    <h2 id="medName"></h2>
+    <h3 id="medPrice"></h3>
+    <p id="medDetails"></p>
+
+    <button onclick="buyNow()">BUY NOW</button>
+    <br>
+    <button class="back" onclick="goBack()">⬅ Back to Home</button>
+
+</div>
+
+<script>
+
+document.getElementById("medName").innerText = localStorage.getItem("med_name");
+document.getElementById("medImg").src = localStorage.getItem("med_image");
+document.getElementById("medPrice").innerText = "₹ " + localStorage.getItem("med_price");
+document.getElementById("medDetails").innerText = localStorage.getItem("med_details");
+
+function buyNow() {
+
+   
+    const loggedInUser = localStorage.getItem("username");
+
+    if (!loggedInUser) {
+        alert("⚠️ Please login first to place an order!");
+        window.location.href = "login.html"; 
+        return;
+    }
+
+    let address = prompt("Enter Address:");
+    if (!address) return;
+
+    let phone = prompt("Enter Phone Number (10 digits):");
+
+    if (!/^[0-9]{10}$/.test(phone)) {
+        alert("Invalid Phone Number!");
+        return;
+    }
+
+    let payment = prompt("Enter Payment Type (UPI / Card / COD):");
+    if (!payment) return;
+
+    alert("✅ Order Placed Successfully!");
+}
+
+function goBack() {
+    window.location.href = "home.html";
+}
+
+</script>
+
+</body>
+</html>

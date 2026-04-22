@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="nav-left">
+        <a href="home.html" class="active">Home</a>
+        <a href="symptoms.html">Symptoms</a>
+        <a href="help.html">Help</a>
+        <a href="about.html">About</a>
+    </div>
+    <div id="navRight"></div>
+</div>
+
+<div class="container">
+
+<!-- ================= ROW 1 ================= -->
+<div class="row-container">
+<button class="arrow" onclick="scrollRow(this,-1)">⬅</button>
+<div class="row">
+
+<div class="card-container" onclick="openMedicine('Paracetamol','image1.avif',50,'Fever & pain relief')"><div class="card" style="background-image:url('image1.avif')"></div><p>Paracetamol</p></div>
+<div class="card-container" onclick="openMedicine('Aspirin','image14.avif',60,'Pain relief & blood thinner')"><div class="card" style="background-image:url('image12.avif')"></div><p>Aspirin</p></div>
+<div class="card-container" onclick="openMedicine('Ibuprofen','image3.avif',80,'Anti-inflammatory')"><div class="card" style="background-image:url('image3.avif')"></div><p>Ibuprofen</p></div>
+<div class="card-container" onclick="openMedicine('Amoxicillin','image4.avif',120,'Antibiotic')"><div class="card" style="background-image:url('image4.avif')"></div><p>Amoxicillin</p></div>
+<div class="card-container" onclick="openMedicine('Cetirizine','image5.avif',40,'Allergy relief')"><div class="card" style="background-image:url('image5.avif')"></div><p>Cetirizine</p></div>
+
+<div class="card-container" onclick="openMedicine('Azithromycin','image6.avif',150,'Infection treatment')"><div class="card" style="background-image:url('image6.avif')"></div><p>Azithromycin</p></div>
+<div class="card-container" onclick="openMedicine('Dolo 650','image7.avif',35,'Fever tablet')"><div class="card" style="background-image:url('image7.avif')"></div><p>Dolo 650</p></div>
+<div class="card-container" onclick="openMedicine('Metformin','image1.avif',90,'Diabetes control')"><div class="card" style="background-image:url('image1.avif')"></div><p>Metformin</p></div>
+<div class="card-container" onclick="openMedicine('Atorvastatin','image9.avif',110,'Cholesterol control')"><div class="card" style="background-image:url('image9.avif')"></div><p>Atorvastatin</p></div>
+<div class="card-container" onclick="openMedicine('Omeprazole','image10.avif',70,'Acidity relief')"><div class="card" style="background-image:url('image10.avif')"></div><p>Omeprazole</p></div>
+
+</div>
+<button class="arrow" onclick="scrollRow(this,1)">➡</button>
+</div>
+
+<!-- ================= ROW 2 ================= -->
+<div class="row-container">
+<button class="arrow" onclick="scrollRow(this,-1)">⬅</button>
+<div class="row">
+
+<div class="card-container" onclick="openMedicine('Pantoprazole','image11.avif',75,'Acid reflux')"><div class="card" style="background-image:url('image11.avif')"></div><p>Pantoprazole</p></div>
+<div class="card-container" onclick="openMedicine('Ranitidine','image12.avif',65,'Ulcer treatment')"><div class="card" style="background-image:url('image12.avif')"></div><p>Ranitidine</p></div>
+<div class="card-container" onclick="openMedicine('Losartan','image13.avif',95,'BP control')"><div class="card" style="background-image:url('image13.avif')"></div><p>Losartan</p></div>
+<div class="card-container" onclick="openMedicine('Amlodipine','image14.avif',85,'Hypertension')"><div class="card" style="background-image:url('image14.avif')"></div><p>Amlodipine</p></div>
+<div class="card-container" onclick="openMedicine('Clopidogrel','imag5.avif',130,'Heart protection')"><div class="card" style="background-image:url('image5.avif')"></div><p>Clopidogrel</p></div>
+
+<div class="card-container" onclick="openMedicine('Warfarin','image1.avif',140,'Blood thinner')"><div class="card" style="background-image:url('image1.avif')"></div><p>Warfarin</p></div>
+<div class="card-container" onclick="openMedicine('Insulin','image14.avif',200,'Diabetes control')"><div class="card" style="background-image:url('image14.avif')"></div><p>Insulin</p></div>
+<div class="card-container" onclick="openMedicine('Salbutamol','image3.avif',90,'Asthma relief')"><div class="card" style="background-image:url('image3.avif')"></div><p>Salbutamol</p></div>
+<div class="card-container" onclick="openMedicine('Montelukast','image4.avif',110,'Allergy control')"><div class="card" style="background-image:url('image4.avif')"></div><p>Montelukast</p></div>
+<div class="card-container" onclick="openMedicine('Levocetirizine','image5.avif',50,'Allergy tablet')"><div class="card" style="background-image:url('image5.avif')"></div><p>Levocetirizine</p></div>
+
+</div>
+<button class="arrow" onclick="scrollRow(this,1)">➡</button>
+</div>
+
+<!-- ================= ROW 3 ================= -->
+<div class="row-container">
+<button class="arrow" onclick="scrollRow(this,-1)">⬅</button>
+<div class="row">
+
+<div class="card-container" onclick="openMedicine('Crocin','image6.avif',40,'Fever tablet')"><div class="card" style="background-image:url('image6.avif')"></div><p>Crocin</p></div>
+<div class="card-container" onclick="openMedicine('Calpol','image7.avif',35,'Pain relief')"><div class="card" style="background-image:url('image7.avif')"></div><p>Calpol</p></div>
+<div class="card-container" onclick="openMedicine('Disprin','image4.avif',30,'Headache relief')"><div class="card" style="background-image:url('image3.avif')"></div><p>Disprin</p></div>
+<div class="card-container" onclick="openMedicine('Combiflam','image9.avif',50,'Pain & fever')"><div class="card" style="background-image:url('image9.avif')"></div><p>Combiflam</p></div>
+<div class="card-container" onclick="openMedicine('Zincovit','image10.avif',100,'Vitamin supplement')"><div class="card" style="background-image:url('image10.avif')"></div><p>Zincovit</p></div>
+
+<div class="card-container" onclick="openMedicine('ORS','image11.avif',25,'Hydration salts')"><div class="card" style="background-image:url('image11.avif')"></div><p>ORS</p></div>
+<div class="card-container" onclick="openMedicine('Digene','image12.avif',45,'Acidity relief')"><div class="card" style="background-image:url('image12.avif')"></div><p>Digene</p></div>
+<div class="card-container" onclick="openMedicine('Gelusil','image13.avif',50,'Gas relief')"><div class="card" style="background-image:url('image13.avif')"></div><p>Gelusil</p></div>
+<div class="card-container" onclick="openMedicine('Benadryl','image14.avif',60,'Cough syrup')"><div class="card" style="background-image:url('image14.avif')"></div><p>Benadryl</p></div>
+<div class="card-container" onclick="openMedicine('Corex','image15.avif',70,'Cold syrup')"><div class="card" style="background-image:url('image15.avif')"></div><p>Corex</p></div>
+
+</div>
+<button class="arrow" onclick="scrollRow(this,1)">➡</button>
+</div>
+
+<!-- ================= ROW 4 ================= -->
+<div class="row-container">
+<button class="arrow" onclick="scrollRow(this,-1)">⬅</button>
+<div class="row">
+
+<div class="card-container" onclick="openMedicine('Vicks','image1.avif',45,'Cold relief')"><div class="card" style="background-image:url('image1.avif')"></div><p>Vicks</p></div>
+<div class="card-container" onclick="openMedicine('Strepsils','image2.avif',60,'Throat lozenges')"><div class="card" style="background-image:url('image2.avif')"></div><p>Strepsils</p></div>
+<div class="card-container" onclick="openMedicine('Ecosprin','image3.avif',55,'Heart care')"><div class="card" style="background-image:url('image3.avif')"></div><p>Ecosprin</p></div>
+<div class="card-container" onclick="openMedicine('Augmentin','image4.avif',180,'Strong antibiotic')"><div class="card" style="background-image:url('image4.avif')"></div><p>Augmentin</p></div>
+<div class="card-container" onclick="openMedicine('Monocef','image5.avif',200,'Infection control')"><div class="card" style="background-image:url('image5.avif')"></div><p>Monocef</p></div>
+
+<div class="card-container" onclick="openMedicine('Taxim','image6.avif',150,'Antibiotic')"><div class="card" style="background-image:url('image6.avif')"></div><p>Taxim</p></div>
+<div class="card-container" onclick="openMedicine('Ciplox','image7.avif',140,'Infection')"><div class="card" style="background-image:url('image7.avif')"></div><p>Ciplox</p></div>
+<div class="card-container" onclick="openMedicine('Norflox','image8.avif',130,'Bacterial infection')"><div class="card" style="background-image:url('image8.avif')"></div><p>Norflox</p></div>
+<div class="card-container" onclick="openMedicine('Allegra','image9.avif',120,'Allergy')"><div class="card" style="background-image:url('image9.avif')"></div><p>Allegra</p></div>
+<div class="card-container" onclick="openMedicine('Sinarest','image10.avif',90,'Cold relief')"><div class="card" style="background-image:url('image10.avif')"></div><p>Sinarest</p></div>
+
+</div>
+<button class="arrow" onclick="scrollRow(this,1)">➡</button>
+</div>
+
+<!-- ================= ROW 5 ================= -->
+<div class="row-container">
+<button class="arrow" onclick="scrollRow(this,-1)">⬅</button>
+<div class="row">
+
+<div class="card-container" onclick="openMedicine('Brufen','image11.avif',70,'Pain relief')"><div class="card" style="background-image:url('image11.avif')"></div><p>Brufen</p></div>
+<div class="card-container" onclick="openMedicine('Flexon','image12.avif',65,'Pain killer')"><div class="card" style="background-image:url('image12.avif')"></div><p>Flexon</p></div>
+<div class="card-container" onclick="openMedicine('Lariago','image13.avif',80,'Malaria treatment')"><div class="card" style="background-image:url('image13.avif')"></div><p>Lariago</p></div>
+<div class="card-container" onclick="openMedicine('Liv52','image14.avif',90,'Liver tonic')"><div class="card" style="background-image:url('image14.avif')"></div><p>Liv52</p></div>
+<div class="card-container" onclick="openMedicine('Shelcal','image15.avif',120,'Calcium supplement')"><div class="card" style="background-image:url('image15.avif')"></div><p>Shelcal</p></div>
+
+<div class="card-container" onclick="openMedicine('Revital','image1.avif',100,'Multivitamin')"><div class="card" style="background-image:url('image1.avif')"></div><p>Revital</p></div>
+<div class="card-container" onclick="openMedicine('Becosules','image2.avif',110,'Vitamin B complex')"><div class="card" style="background-image:url('image2.avif')"></div><p>Becosules</p></div>
+<div class="card-container" onclick="openMedicine('Neurobion','image3.avif',90,'Nerve health')"><div class="card" style="background-image:url('image3.avif')"></div><p>Neurobion</p></div>
+<div class="card-container" onclick="openMedicine('Evion','image4.avif',85,'Vitamin E')"><div class="card" style="background-image:url('image4.avif')"></div><p>Evion</p></div>
+<div class="card-container" onclick="openMedicine('Limcee','image5.avif',60,'Vitamin C')"><div class="card" style="background-image:url('image5.avif')"></div><p>Limcee</p></div>
+
+</div>
+<button class="arrow" onclick="scrollRow(this,1)">➡</button>
+</div>
+
+</div>
+
+<script>
+
+function openMedicine(name, image, price, details) {
+    localStorage.setItem("med_name", name);
+    localStorage.setItem("med_image", image);
+    localStorage.setItem("med_price", price);
+    localStorage.setItem("med_details", details);
+    window.location.href = "medicine.html";
+}
+
+function scrollRow(button, direction) {
+    const row = button.parentElement.querySelector(".row");
+    const card = row.querySelector(".card-container");
+
+    const scrollAmount = card.offsetWidth + 20;
+
+    row.scrollBy({
+        left: direction * scrollAmount,
+        behavior: "smooth"
+    });
+    
+}
+
+/* LOGIN */
+window.onload = function () {
+    const username = localStorage.getItem("username");
+    const nav = document.getElementById("navRight");
+
+    if (username) {
+        nav.innerHTML = `
+            <span>👤 ${username}</span>
+            <a href="#" onclick="logout()">Logout</a>
+        `;
+    } else {
+        nav.innerHTML = `<a href="login.html">Login</a>`;
+    }
+};
+
+function logout() {
+    localStorage.removeItem("username");
+    location.reload();
+}
+
+</script>
+
+</body>
+</html>
